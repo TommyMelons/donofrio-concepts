@@ -1,6 +1,8 @@
 # D'Onofrio Homepage Concepts
 
-Open `index.html` to review all five directions in one selector. Each concept can also be opened full screen from the selector.
+`index.html` is the working D'Onofrio site (the Hybrid direction). The original concept selector lives at `concepts.html`.
+
+Site pages: `index.html`, `projects.html`, `project-idlewild.html`, `project-coned-74th.html`, `services.html`, `about.html`, `contact.html`. Shared styles are `styles/concept-5.css` plus `styles/pages.css`. Client job photos live in `assets/work/` (resized, metadata stripped, `-sm` variants for mobile). `scripts/gallery.js` powers the project photo lightbox.
 
 Concept 5, Hybrid, is the direction to build. It keeps Concept 1’s editorial layout and Archivo Black headlines, with Concept 2’s navy, cream, and brick palette, the family seal, the navy trust band, and the family story. Drone footage and other client media replace the hero when they are received.
 
