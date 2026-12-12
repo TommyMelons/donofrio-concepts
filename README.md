@@ -37,3 +37,12 @@ Concept 5, Hybrid, is the direction to build. Drone footage and other client med
 - Final service priorities and the type of estimate or qualification request the contact form should collect.
 
 Project sections use names and photography published on D'Onofrio's current website. Remaining stock hero and crew photography is representative and should be replaced with approved D'Onofrio assets before launch.
+
+## Launch checklist
+
+1. Confirm the domain (donofrio.biz or donofriogc.com) and move hosting off this public concepts repo to a private repo on Netlify or similar.
+2. Remove `<meta name="robots" content="noindex, nofollow">` from every page.
+3. Add a canonical tag, sitemap.xml and robots.txt for the real domain, and update og:url, og:image and JSON-LD URLs.
+4. Fix 404.html paths (currently prefixed with /donofrio-concepts/ for GitHub Pages).
+5. Remove concepts.html and concept-1 to concept-5 from the production build.
+6. Confirm info@donofrio.biz is a monitored inbox.
