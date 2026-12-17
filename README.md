@@ -45,4 +45,4 @@ Project sections use names and photography published on D'Onofrio's current webs
 3. Add a canonical tag, sitemap.xml and robots.txt for the real domain, and update og:url, og:image and JSON-LD URLs.
 4. Fix 404.html paths (currently prefixed with /donofrio-concepts/ for GitHub Pages).
 5. Remove concepts.html and concept-1 to concept-5 from the production build.
-6. Confirm info@donofrio.biz is a monitored inbox.
+6. Confirm reception@donofriogc.com is a monitored inbox.

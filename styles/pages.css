@@ -210,3 +210,39 @@ a.project:hover .project-frame img { transform: scale(1.03); }
 .family-seal strong { font-size: 26px; letter-spacing: -.05em; }
 @media (max-width: 600px) { .family-seal strong { font-size: 21px; } }
 .project-feature .feature-copy { font: 400 18px/1.55 "DM Sans", sans-serif; letter-spacing: 0; text-transform: none; color: var(--cream); }
+
+/* Dec 17: video hero, clients, photo feature, also underway, field mosaic, partners */
+.hero-video video { display: block; width: 100%; height: min(66vw, 760px); object-fit: cover; filter: saturate(.8) contrast(1.05); background: var(--navy); }
+.clients { display: flex; flex-wrap: wrap; align-items: baseline; gap: 14px 32px; padding: 28px var(--pad); border-bottom: 1px solid var(--navy); background: var(--paper); }
+.clients .section-label { margin: 0; }
+.clients ul { display: flex; flex-wrap: wrap; gap: 10px 28px; margin: 0; padding: 0; list-style: none; }
+.clients li { color: var(--navy); font: 400 clamp(16px, 1.4vw, 20px)/1.2 "Archivo Black", sans-serif; letter-spacing: -.01em; }
+.project-feature.has-photo { display: block; padding: 0; }
+.project-feature .feature-photo { margin: 0; }
+.project-feature .feature-photo img { width: 100%; aspect-ratio: 2.4 / 1; object-fit: cover; filter: saturate(.85) contrast(1.05); }
+.project-feature .feature-body { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); grid-template-areas: "tag tag" "title copy" "meta copy"; column-gap: 56px; align-items: end; padding: clamp(28px, 4vw, 56px); }
+.project-feature.has-photo .feature-tag { margin-bottom: clamp(24px, 3vw, 40px); }
+@media (max-width: 900px) {
+  .project-feature .feature-body { grid-template-columns: 1fr; grid-template-areas: "tag" "title" "meta" "copy"; }
+  .project-feature .feature-photo img { aspect-ratio: 16 / 10; }
+}
+.also-board { grid-column: 1 / -1; padding-top: 12px; }
+.also-board ul { margin: 12px 0 0; padding: 0; list-style: none; border-top: 1px solid var(--navy); display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.also-board li { padding: 16px 16px 16px 0; border-bottom: 1px solid var(--navy); color: var(--navy); font-size: 17px; font-weight: 600; }
+.field-mosaic { padding: 96px var(--pad); border-bottom: 1px solid var(--navy); background: var(--cream); }
+.mosaic { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-auto-rows: clamp(160px, 18vw, 280px); gap: 12px; }
+.mosaic a { display: block; overflow: hidden; border: 1px solid var(--navy); }
+.mosaic a:first-child { grid-column: span 2; grid-row: span 2; }
+.mosaic img { width: 100%; height: 100%; object-fit: cover; filter: saturate(.9); transition: transform .15s ease; }
+.mosaic a:hover img { transform: scale(1.03); }
+@media (max-width: 700px) { .mosaic { grid-template-columns: 1fr 1fr; grid-auto-rows: 160px; } .mosaic a:first-child { grid-column: 1 / -1; grid-row: span 1; } }
+.partners { padding: 96px var(--pad); border-top: 1px solid var(--navy); background: var(--paper); }
+.partner-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 1px solid var(--navy); }
+.partner-grid > div { padding: 24px 24px 24px 0; }
+.partner-grid > div + div { padding-left: 24px; border-left: 1px solid var(--navy); }
+.partner-grid h3 { margin: 0 0 10px; color: var(--navy); font: 20px/1.1 "Archivo Black", sans-serif; text-transform: uppercase; letter-spacing: -.02em; }
+.partner-grid p { margin: 0; font-size: 16px; line-height: 1.55; }
+.partner-ready { display: flex; flex-wrap: wrap; gap: 24px; align-items: center; justify-content: space-between; margin-top: 24px; padding-top: 24px; border-top: 1px solid var(--navy); }
+.partner-ready p { margin: 0; max-width: 70ch; font-size: 16px; line-height: 1.55; }
+@media (max-width: 900px) { .partner-grid { grid-template-columns: 1fr 1fr; } .partner-grid > div:nth-child(3) { padding-left: 0; border-left: 0; } .partner-grid > div:nth-child(n+3) { border-top: 1px solid var(--navy); } }
+@media (max-width: 600px) { .partner-grid { grid-template-columns: 1fr; } .partner-grid > div, .partner-grid > div + div { padding-left: 0; border-left: 0; } .partner-grid > div + div { border-top: 1px solid var(--navy); } }
